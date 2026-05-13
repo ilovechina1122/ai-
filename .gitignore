@@ -1,0 +1,31 @@
+# Claude配置
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖文件（如果是用包管理器）
+node_modules/
+package-lock.json
+yarn.lock
+
+# 环境变量
+.env
+.env.local
+
+# 临时文件
+*.tmp
+*.log
+build/
+dist/
+
+# 开发工具
+*.pbxproj
+*.xcworkspace
