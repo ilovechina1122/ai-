@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>赛博朋克设计法则 - CYBER_KNOWLEDGE</title>
+    <meta name="description" content="探索霓虹灯光与暗黑美学的完美结合，打造令人印象深刻的数字界面">
+    <link rel="stylesheet" href="styles/article.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="cyber-grid"></div>
+    <div class="glitch-overlay"></div>
+
+    <!-- 导航栏 -->
+    <nav class="cyber-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-microchip"></i>
+                <span>CYBER_KNOWLEDGE</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">首页</a></li>
+                <li><a href="index.html#blog" class="nav-link">博客</a></li>
+                <li><a href="index.html#about" class="nav-link">关于</a></li>
+                <li><a href="index.html#projects" class="nav-link">项目</a></li>
+                <li><a href="index.html#contact" class="nav-link">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 文章头部 -->
+    <header class="article-header">
+        <div class="container">
+            <div class="article-meta">
+                <span class="date">2024-01-15</span>
+                <span class="category">技术</span>
+                <span class="read-time">5 分钟阅读</span>
+            </div>
+            <h1 class="article-title">赛博朋克设计法则</h1>
+            <div class="article-author">
+                <img src="https://picsum.photos/seed/avatar1/50/50" alt="作者头像" class="author-avatar">
+                <div class="author-info">
+                    <span class="author-name">CyberCoder</span>
+                    <span class="author-role">UI/UX Designer</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 文章内容 -->
+    <main class="article-content">
+        <div class="container">
+            <article class="article-body">
+                <div class="article-intro">
+                    <p>在数字世界的边缘，赛博朋克美学正在重新定义我们与界面交互的方式。本文将深入探索如何将霓虹灯光、暗黑主题和未来感元素完美融合，创造令人印象深刻的数字体验。</p>
+                </div>
+
+                <h2>什么是赛博朋克设计？</h2>
+                <p>赛博朋克设计源于赛博朋克科幻文化，通常包含以下核心元素：</p>
+                <ul>
+                    <li>高对比度的配色方案（霓虹蓝、紫色、粉色）</li>
+                    <li>暗黑背景与亮色文字的强烈对比</li>
+                    <li>霓虹灯效果和发光边框</li>
+                    <li>网格背景和未来感纹理</li>
+                    <li>故障艺术和扭曲效果</li>
+                </ul>
+
+                <h2>配色法则</h2>
+                <p>赛博朋克的配色遵循严格的视觉层次：</p>
+                <pre><code class="language-css">/* 主色调 - 霓虹蓝 */
+:root {
+    --neon-blue: #00ffff;
+    --neon-pink: #ff00ff;
+    --neon-yellow: #ffff00;
+    --dark-bg: #0a0a0a;
+    --glass-effect: rgba(255, 255, 255, 0.05);
+}</code></pre>
+
+                <h2>字体选择</h2>
+                <p>字体选择对营造赛博朋克氛围至关重要：</p>
+                <ul>
+                    <li><strong>标题</strong>: Orbitron - 未来感十足的等宽字体</li>
+                    <li><strong>正文</strong>: Noto Sans SC - 清晰易读的无衬线字体</li>
+                    <li><strong>代码</strong: Consolas 或 Monaco - 程序员友好的等宽字体</li>
+                </ul>
+
+                <h2>动画效果</h2>
+                <p>流畅的动画是赛博朋克设计的灵魂：</p>
+                <pre><code class="language-css">/* 霓虹闪烁效果 */
+@keyframes neon-flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+/* 故障效果 */
+@keyframes glitch {
+    0%, 100% {
+        transform: translate(0);
+        text-shadow: 2px 2px 0 var(--neon-pink);
+    }
+    25% {
+        transform: translate(-2px, 2px);
+    }
+}</code></pre>
+
+                <h2>网格背景</h2>
+                <p>网格背景是赛博朋克的标志性元素：</p>
+                <pre><code class="language-css">.cyber-grid {
+    background-image:
+        linear-gradient(rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: grid-move 20s linear infinite;
+}</code></pre>
+
+                <h2>玻璃拟态效果</h2>
+                <p>结合玻璃拟态增强层次感：</p>
+                <pre><code class="language-css">.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}</code></pre>
+
+                <h2>实践建议</h2>
+                <ol>
+                    <li><strong>保持克制</strong> - 避免过度使用特效</li>
+                    <li><strong>注重层次</strong> - 使用不同的透明度和模糊度</li>
+                    <li><strong>响应式设计</strong> - 确保在所有设备上都有良好体验</li>
+                    <li><strong>性能优化</strong> - 合理使用动画和特效</li>
+                    <li><strong>无障碍性</strong> - 确保文字可读性和对比度</li>
+                </ol>
+
+                <h2>案例分析</h2>
+                <p>让我们看一个完整的赛博朋克风格组件示例：</p>
+                <pre><code class="language-html">&lt;div class="cyber-button"&gt;
+    &lt;span class="button-text"&gt;进入矩阵&lt;/span&gt;
+    &lt;div class="button-glow"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+                <pre><code class="language-css">.cyber-button {
+    position: relative;
+    background: linear-gradient(45deg, var(--neon-blue), var(--neon-pink));
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.button-text {
+    position: relative;
+    z-index: 1;
+    color: var(--dark-bg);
+    font-weight: 700;
+}
+
+.button-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transition: width 0.6s, height 0.6s;
+}
+
+.cyber-button:hover .button-glow {
+    width: 300px;
+    height: 300px;
+}</code></pre>
+
+                <h2>总结</h2>
+                <p>赛博朋克设计不仅仅是视觉风格，更是一种态度——对未来的憧憬、对技术的热爱、对美学的追求。通过合理运用霓虹配色、未来字体和流畅动画，我们可以创造出令人印象深刻的数字体验。</p>
+                <p>记住，好的设计不仅要美观，更要服务于功能。在追求视觉效果的同时，永远不要忘记用户体验的重要性。</p>
+            </article>
+
+            <!-- 评论区 -->
+            <section class="comments-section">
+                <h3>评论</h3>
+                <div class="comment-form">
+                    <textarea placeholder="分享你的想法..." rows="4"></textarea>
+                    <button class="btn-submit">发表评论</button>
+                </div>
+                <div class="comments-list">
+                    <div class="comment">
+                        <img src="https://picsum.photos/seed/user1/40/40" alt="用户头像" class="comment-avatar">
+                        <div class="comment-content">
+                            <div class="comment-header">
+                                <span class="comment-author">DesignFan</span>
+                                <span class="comment-time">2小时前</span>
+                            </div>
+                            <p class="comment-text">太棒了！这篇文章对我设计网站的帮助很大。霓虹效果确实很吸引人！</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="cyber-footer">
+        <div class="container">
+            <p>&copy; 2024 CYBER_KNOWLEDGE. All rights reserved.</p>
+            <p>Powered by <span class="tech-highlight">HTML5</span> • <span class="tech-highlight">CSS3</span> • <span class="tech-highlight">JavaScript</span></p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+    <script src="js/article.js"></script>
+</body>
+</html>
